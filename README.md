@@ -39,7 +39,7 @@ a fixed hosted MCP server, and a task Skill. It does not select your chat model 
 
 ## 2. Register or sign in and obtain an application API Token
 
-1. Open [Ace Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=opencode_suno_plugin_readme_key), register/sign in, and find **General application**. If none exists, choose **Initialize General Application**.
+1. Open [Ace Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=opencode_suno_plugin_readme_key), register/sign in, and find **General application**.
 2. Check Suno service access, application balance and [current pricing](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=opencode_suno_plugin_readme_pricing). A dedicated application's token may only access that service.
 3. Copy the API Key, or choose **Manage Keys → Create** for a separately named `OpenCode Suno` token.
 
