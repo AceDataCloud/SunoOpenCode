@@ -34,7 +34,7 @@ Git版本与npm发布分开记，本文不宣称npm已发布；[官方社区目�
 
 ## 2. 注册登录并获取应用 API Token
 
-1. 打开 [Ace Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=opencode_suno_plugin_zh_key)，注册或登录，找到 **General application（通用应用）**。没有时先点 **Initialize General Application**。
+1. 打开 [Ace Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=opencode_suno_plugin_zh_key)，注册或登录，找到 **General application（通用应用）**。
 2. 核对 Suno 权限、余额与 [当前价格](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=opencode_suno_plugin_zh_pricing)。专用应用的 Token 可能只允许该服务。
 3. 在卡片复制 API Key；也可进入 **Manage Keys → Create** 创建名为 `OpenCode Suno` 的独立 Key。
 
