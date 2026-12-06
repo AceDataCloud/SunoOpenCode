@@ -47,9 +47,7 @@ a fixed hosted MCP server, and a task Skill. It does not select your chat model 
 
 4. Review expiry and usage limits. If enabling **Allowed APIs**, include `/suno/audios` and `/suno/tasks` for music and same-task lookup. Other operations, such as lyrics, may need additional APIs.
 
-![Create a separate restricted application key — redacted Ace tutorial](assets/create-api-key-en.png)
-
-These existing author-owned screenshots are from the SunoDify tutorial commit shown in each URL, reused 2026-10-18. They show Ace account steps, not OpenCode; real key characters are redacted. The screenshot name `Dify tutorial` is from that source; use `OpenCode Suno` for this integration. Copy the raw token, without `Bearer `, spaces or quotes. A `platform-...` management token is not a generation API Token. No free-credit amount is promised.
+This existing author-owned screenshot is from the SunoDify tutorial commit shown in each URL, reused 2026-10-18. It shows Ace account steps, not OpenCode; real key characters are redacted. Use `OpenCode Suno` for this integration. Copy the raw token, without `Bearer `, spaces or quotes. A `platform-...` management token is not a generation API Token. No free-credit amount is promised.
 
 ## 3. Paste the token in OpenCode
 

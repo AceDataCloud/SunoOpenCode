@@ -42,9 +42,7 @@ Git版本与npm发布分开记，本文不宣称npm已发布；[官方社区目�
 
 4. 核对有效期和用量限制。如启用 **Allowed APIs**，音乐首用至少允许 `/suno/audios`、`/suno/tasks`；歌词等操作可能需要其他 API。
 
-![创建单独的应用 Key；真实凭据已遮挡](../assets/create-api-key-en.png)
-
-图片复用作者自有 SunoDify 教程的固定 commit，2026-10-18 收集使用；它们说明 Ace 账号步骤，不是 OpenCode 操作。图中 `Dify tutorial` 是原教程示例名，这里请填 `OpenCode Suno`。复制原始 Token，不加 `Bearer `、空格或引号。`platform-...` 管理 Token 不能代替生成 Key。以账号实际显示的余额为准，不保证免费额度。
+图片复用作者自有 SunoDify 教程的固定 commit，2026-10-18 收集使用；它说明 Ace 账号步骤，不是 OpenCode 操作。复制原始 Token，不加 `Bearer `、空格或引号。`platform-...` 管理 Token 不能代替生成 Key。以账号实际显示的余额为准，不保证免费额度。
 
 ## 3. 在 OpenCode 原生入口粘贴
 
