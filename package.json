@@ -1,6 +1,6 @@
 {
   "name": "@acedatacloud/opencode-suno",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Suno music generation, lyrics and same-task results in OpenCode 2, provided by Ace Data Cloud.",
   "type": "module",
   "exports": {
