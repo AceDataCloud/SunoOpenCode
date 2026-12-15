@@ -4,6 +4,8 @@ A native **OpenCode 2** plugin for Suno music, lyrics and task results. Install 
 
 Independent integration by **Ace Data Cloud**. It is not made or endorsed by the Suno or OpenCode teams. [简体中文](readme/README_zh_Hans.md) · [Privacy](PRIVACY.md) · [Source/provenance](docs/SOURCES.md).
 
+Pass `chirp-v6.1` or `chirp-v6.1-wild` as `model` to `suno_generate_music`. Use `suno_list_models` to inspect the available models.
+
 ## 1. Install the released plugin
 
 Requires **OpenCode 2.0.26+**. Check `opencode --version`; OpenCode 1 has a different plugin API.

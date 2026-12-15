@@ -12,6 +12,8 @@ metadata:
 
 This is an Ace Data Cloud integration. It is not an official Suno or OpenCode product.
 
+Pass `chirp-v6.1` or `chirp-v6.1-wild` as `model` to `suno_generate_music`. Use `suno_list_models` to inspect the available models.
+
 ## Connect
 
 Install the plugin, open `/connect`, choose **Suno by Ace Data Cloud**, and enter a

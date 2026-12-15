@@ -4,6 +4,8 @@
 
 这是 **Ace Data Cloud** 提供的独立集成，不是 Suno 或 OpenCode 官方产品，也没有宣称获得其背书。[English](../README.md) · [隐私与费用](../PRIVACY.md) · [图片来源](../docs/SOURCES.md)。
 
+在 `suno_generate_music` 的 `model` 参数中传入 `chirp-v6.1` 或 `chirp-v6.1-wild`。通过 `suno_list_models` 可查看当前型号。
+
 ## 1. 安装已合并插件
 
 要求 **OpenCode 2.0.26+**，先 `opencode --version` 核对。OpenCode 1 的插件API不同。
